@@ -298,3 +298,4 @@
 {"at":"2026-12-01T12:17:19.754Z","found":1,"fresh":1,"priced":0,"sharp":0,"shown":1,"values":0,"held":0,"http":{"ok":37,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
 {"at":"2026-12-01T14:17:20.155Z","found":9,"fresh":9,"priced":0,"sharp":0,"shown":3,"values":0,"held":0,"http":{"ok":37,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
 {"at":"2026-12-01T16:05:15.187Z","found":8,"fresh":4,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":37,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
+{"at":"2026-12-01T16:17:21.331Z","found":4,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":36,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
