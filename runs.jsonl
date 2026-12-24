@@ -1,14 +1,3 @@
-{"at":"2026-11-19T00:23:00.795Z","found":4,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":35,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T02:17:17.779Z","found":2,"fresh":2,"priced":2,"sharp":2,"shown":2,"values":0,"held":0,"http":{"ok":36,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T04:17:25.394Z","found":0,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":35,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T06:17:20.471Z","found":0,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":35,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T08:17:21.915Z","found":0,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":35,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T10:17:22.460Z","found":1,"fresh":1,"priced":1,"sharp":1,"shown":1,"values":0,"held":0,"http":{"ok":40,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T10:21:21.404Z","found":1,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":40,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T12:17:20.870Z","found":3,"fresh":3,"priced":1,"sharp":1,"shown":2,"values":0,"held":0,"http":{"ok":44,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T14:17:19.868Z","found":2,"fresh":2,"priced":1,"sharp":1,"shown":1,"values":0,"held":0,"http":{"ok":42,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T16:17:16.690Z","found":1,"fresh":1,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":42,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
-{"at":"2026-11-19T18:17:20.172Z","found":2,"fresh":2,"priced":1,"sharp":1,"shown":1,"values":0,"held":0,"http":{"ok":43,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
 {"at":"2026-11-19T20:17:22.822Z","found":1,"fresh":1,"priced":0,"sharp":0,"shown":1,"values":0,"held":0,"http":{"ok":37,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
 {"at":"2026-11-19T20:37:17.214Z","found":1,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":36,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
 {"at":"2026-11-19T22:17:18.804Z","found":0,"fresh":0,"priced":0,"sharp":0,"shown":0,"values":0,"held":0,"http":{"ok":35,"failed":0},"sports":["nba","wnba","football","tennis","dota2","cs2"]}
